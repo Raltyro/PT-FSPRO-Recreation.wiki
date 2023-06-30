@@ -30,9 +30,10 @@ After you have made one, now you can open this with github desktop and you shoul
 Now that you have downloaded the project, were still not done yet!  
 You still have to need to get the assets from Pizza Tower for the sounds!
 
-Lucky for you, i have provided an download link for the compressed assets that still have it's glorious quality and it's below here!  
+Lucky for you, i have provided an download link for the compressed assets that still have it's glorious quality and it's below here!
+
+https://mega.nz/file/gQwDULaJ#rdS4_qkBaTA7i9y87lAO4z3ZJBi0MvlG5jz5-sf_o4M  
 (I'm still not sure if this is okay, i have asked several mod makers, they said it is okay, but i haven't asked the actual devs of Pizza Tower yet, please let me know if this is not okay to share todo, i'll try to find an way to lock this for peoples who have pizza tower on steam)  
-https://mega.nz/file/gQwDULaJ#rdS4_qkBaTA7i9y87lAO4z3ZJBi0MvlG5jz5-sf_o4M
 
 Well you can extract the assets from the banks to wavs with the [Unofficial FMOD Banks Tool](https://gamebanana.com/tools/12100), but i do not recommend that because it's heavy (4gb) and it's uncompressed
 
